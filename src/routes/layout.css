@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+	--color-neon: #22d3ee;
+	--color-violet-neon: #a855f7;
+	--color-surface: #0a0a0a;
+}
+
+body {
+	@apply bg-black font-sans text-white antialiased;
+}
+
+/* Slider */
+.range {
+	@apply h-1.5 w-full cursor-pointer appearance-none rounded-full;
+	background: linear-gradient(
+		to right,
+		var(--fill) 0%,
+		var(--fill) var(--pct),
+		#9ca3af var(--pct),
+		#9ca3af 100%
+	);
+}
+.range::-webkit-slider-thumb {
+	@apply size-4 appearance-none rounded-full border-0;
+	background: var(--fill);
+	box-shadow: 0 0 10px var(--fill);
+}
+.range::-moz-range-thumb {
+	@apply size-4 rounded-full border-0;
+	background: var(--fill);
+	box-shadow: 0 0 10px var(--fill);
+}
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';

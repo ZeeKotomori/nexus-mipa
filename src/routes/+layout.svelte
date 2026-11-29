@@ -1,0 +1,15 @@
+<script>
+	import './layout.css';
+	import { page } from '$app/state';
+	import BottomNav from '#lib/components/BottomNav.svelte';
+
+	let { children } = $props();
+	let hideNav = $derived(['/notifikasi', '/pengaturan'].some((p) => page.url.pathname.startsWith(p)));
+</script>
+
+<svelte:head><title>Nexus MIPA</title></svelte:head>
+
+<div class="mx-auto min-h-dvh max-w-md bg-surface px-6 pt-6 {hideNav ? 'pb-10' : 'pb-28'}">
+	{@render children()}
+</div>
+{#if !hideNav}<BottomNav />{/if}
