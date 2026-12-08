@@ -1,9 +1,14 @@
 <script>
 	import './layout.css';
+	import { onMount } from 'svelte';
 	import { page } from '$app/state';
 	import BottomNav from '#lib/components/BottomNav.svelte';
+	import { initTheme } from '#lib/theme.svelte.js';
 
 	let { children } = $props();
+
+	onMount(initTheme);
+
 	let hideNav = $derived(['/notifikasi', '/pengaturan'].some((p) => page.url.pathname.startsWith(p)));
 </script>
 

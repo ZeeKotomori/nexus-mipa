@@ -17,8 +17,8 @@
 
 	const topics = [
 		{ title: 'Gerak', desc: 'Gerak dan Lintasan Benda', icon: Orbit, href: '/topik/gerak' },
-		{ title: 'Gelombang', desc: 'Gelombang dan Getaran', icon: AudioWaveform, href: '/perpus/gelombang' },
-		{ title: 'Energi', desc: 'Energi dan Transformasinya', icon: Zap, href: '/perpus/dinamika' }
+		{ title: 'Gelombang Mekanika', desc: 'Gelombang dan Getaran', icon: AudioWaveform, href: '/perpus/gelombang' },
+		{ title: 'Hukum Newton', desc: 'Energi dan Transformasinya', icon: Zap, href: '/perpus/dinamika' }
 	];
 </script>
 
