@@ -77,7 +77,7 @@
 </ul>
 
 {#if menuOpen}
-	<div class="fixed inset-0 z-20 mx-auto flex max-w-md justify-end">
+	<div class="fixed inset-0 z-20 mx-auto flex justify-end md:max-w-md">
 		<button
 			class="absolute inset-0 bg-black/40 backdrop-blur-sm"
 			aria-label="Tutup menu"

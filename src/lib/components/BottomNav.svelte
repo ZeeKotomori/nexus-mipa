@@ -14,7 +14,7 @@
 </script>
 
 <nav
-	class="fixed inset-x-0 bottom-0 z-10 mx-auto flex max-w-md justify-around rounded-t-2xl border border-white/10 bg-neutral-950/95 px-2 pt-3 pb-4 backdrop-blur"
+	class="fixed inset-x-0 bottom-0 z-10 mx-auto flex justify-around rounded-t-2xl border border-white/10 bg-neutral-950/95 px-2 pt-3 pb-4 backdrop-blur md:max-w-md"
 >
 	{#each items as { href, label, icon: Icon }}
 		<a {href} class="flex w-16 flex-col items-center gap-1 text-[11px] font-medium
